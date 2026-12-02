@@ -6,6 +6,8 @@ I have started this list because of my strong recommendation to Linux users to a
 
 
 
+**[Support volunteer driver development](https://ko-fi.com/usbwifi)** with ongoing patches and triage. Good work is taken to the Linux kernel for inclusion. This site accounts for a lot of the dramatic improvement of Linux USB WiFi drivers over the last few years. This site is run by volunteers, for free, and we're grateful for any support.
+
 | Adapter                         | Chipset   | Ver | Price    | Link                                                               |
 |---------------------------------|-----------|-----|----------|--------------------------------------------------------------------|
 | EDUP EP-B3536 [1] [4]           | rtl8761BU | 5.1 | 10 USD   | https://amazon.com/dp/B09KG7QQ5V                                   |
