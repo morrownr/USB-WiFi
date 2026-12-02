@@ -2,6 +2,8 @@
 
 Updated as of 2026-05-17
 
+**[Support volunteer driver development](https://ko-fi.com/usbwifi)** with ongoing patches and triage. Good work is taken to the Linux kernel for inclusion. This site accounts for a lot of the dramatic improvement of Linux USB WiFi drivers over the last few years. This site is run by volunteers, for free, and we're grateful for any support.
+
 This document is a summary that includes information about many modern USB WiFi chipsets. If you see errors in this information, please post in Issues.
 
 Not all USB WiFi adapters are created equally.  While the chipset and driver dictate which WiFi features are supported (e.g. which frequency bands), the maker of the adapter is free to decide on the performance of the antenna(s), the quality of the amp and whether the device requires mode switching and so on.

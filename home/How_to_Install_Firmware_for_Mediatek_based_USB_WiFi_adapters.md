@@ -5,6 +5,8 @@ Maintained by @morrownr
 
 Updated: 2025-05-18
 
+**[Support volunteer driver development](https://ko-fi.com/usbwifi)** with ongoing patches and triage. Good work is taken to the Linux kernel for inclusion. This site accounts for a lot of the dramatic improvement of Linux USB WiFi drivers over the last few years. This site is run by volunteers, for free, and we're grateful for any support.
+
 Purpose: Provide the steps to install or upgrade firmware for Mediatek
 or rtw88 based USB WiFi adapters. Some Linux distros do not include the
 firmware that is necessary to support USB WiFi adapters. Debian prior to
