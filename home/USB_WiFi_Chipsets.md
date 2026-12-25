@@ -10,6 +10,7 @@ Note: Some chipsets may be listed with good in-kernel drivers but are not recomm
 
 | Chipset           | Standard | Maximum<br>Channel<br>Width   | Linux<br>In-Kernel<br>Driver | AP Mode        | Monitor Mode   | Recommended<br>For<br>Linux |
 |:------------------:|----------|:-----:|:----------------------------:|:----------------:|:----------------:|:-----------------:|
+Mediatek MT7928   | WiFi 7   |  320  |:heavy_check_mark: 7.4+ [8]   |:heavy_check_mark:|:heavy_check_mark:| tbd |
 Mediatek MT7927   | WiFi 7   |  320  |:heavy_check_mark: 7.2+       |:heavy_check_mark:|:heavy_check_mark:| Yes |
 Mediatek MT7925   | WiFi 7   |  160  |:heavy_check_mark: 6.7+       |:heavy_check_mark:|:heavy_check_mark:| Yes [4] |
 Realtek RTL8922au | WiFi 7   |  160  |:x: [6]                       |                  |                  | No  |
@@ -80,3 +81,7 @@ https://github.com/lwfinger/rtw88
 -----
 
 [7] Realtek WiFi 6 chip based adapters are mostly multi-state adapters meaning that they have a Windows driver onboard. This can cause problems for Linux users so I recommend you search for adapters that are single-state (no Windows driver onboard). However, it can be a challenge to find single-state adapters that use the Realtek WiFi 6 chips at this time so I recommend that you consult The Plug and Play List for best results. Testing has shown that adapters with the rtl8952/32cu chips are particularly problematic.
+
+-----
+
+[8] The mt7928 driver is in the Linux kernel but no hardware can be found yet. This is a new chip.
