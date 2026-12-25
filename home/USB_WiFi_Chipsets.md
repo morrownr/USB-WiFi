@@ -1,6 +1,6 @@
 ## USB WiFi chipset information for Linux
 
-Updated as of 2026-05-17
+Updated as of 2026-12-24
 
 This document is a summary that includes information about many modern USB WiFi chipsets. If you see errors in this information, please post in Issues.
 
@@ -13,7 +13,7 @@ Note: Some chipsets may be listed with good in-kernel drivers but are not recomm
 Mediatek MT7927   | WiFi 7   |  320  |:heavy_check_mark: 7.2+       |:heavy_check_mark:|:heavy_check_mark:| Yes |
 Mediatek MT7925   | WiFi 7   |  160  |:heavy_check_mark: 6.7+       |:heavy_check_mark:|:heavy_check_mark:| Yes [4] |
 Realtek RTL8922au | WiFi 7   |  160  |:x: [6]                       |                  |                  | No  |
-Realtek RTL8912au | WiFi 7   |  160  |:x:                           |                  |                  | No  |
+Realtek RTL8912au | WiFi 7   |  160  |:heavy_check_mark: 6.19+      |:heavy_check_mark:|:heavy_check_mark:| tbd |
 Realtek RTL8852cu | WiFi 6E  |  160  |:heavy_check_mark: 6.19+ [6]  |:heavy_check_mark:|:heavy_check_mark:| No  |
 Realtek RTL8832cu | WiFi 6E  |  160  |:heavy_check_mark: 6.19+      |:heavy_check_mark:|:heavy_check_mark:| Yes [7] |
 Mediatek MT7921au | WiFi 6E  |   80  |:heavy_check_mark: 5.18+      |:heavy_check_mark:|:heavy_check_mark:| Yes |
