@@ -5,6 +5,8 @@
 > We attempt to provide accurate information but many factors that are beyond our control can contribute to less than expected results.
 > You are responsible for ensuring the accuracy and applicability of any information you use to make a decision.
 
+**[Support volunteer driver development](https://ko-fi.com/usbwifi)** with ongoing patches and triage. Good work is taken to the Linux kernel for inclusion. This site accounts for a lot of the dramatic improvement of Linux USB WiFi drivers over the last few years. This site is run by volunteers, for free, and we're grateful for any support.
+
 If you are interested in USB WiFi information for Linux, you have come to the right place. This little github site started some years ago in an effort to help Linux users with information that would help them make informed choices about what USB WiFi adapters would work best for them. The site has grown over the years and many thousands of Linux users stop by every month. While here, users will discover that wireless networking support in Linux has improved dramatically over the last 5-7 years. The information here shows many products that work really well with Linux. We hope that the improvements to Linux wireless support continue into the future but until there is universal excellent support, it is important to be informed before buying wireless products.
 
 There are many USB WiFi adapters that work without the need to install a driver in Linux.
